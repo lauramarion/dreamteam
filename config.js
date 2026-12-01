@@ -7,7 +7,8 @@ const READERS = [
   'Zoé',
   'Clémence',
   'Romane',
-  'Océane'
+  'Océane',
+  'Laurie'
 ];
 
 // Reader accent colors (CSS variables defined in styles.css)
@@ -20,7 +21,8 @@ const COLORS = {
   'Zoé': 'var(--reader-zoe)',
   'Clémence': 'var(--reader-clemence)',
   'Romane': 'var(--reader-romane)',
-  'Océane': 'var(--reader-oceane)'
+  'Océane': 'var(--reader-oceane)',
+  'Laurie': 'var(--reader-laurie)'
 };
 const EMOJI = {
   'Emiline': '🌈',
@@ -31,7 +33,8 @@ const EMOJI = {
   'Zoé': '✨',
   'Clémence': '🌻',
   'Romane': '🐼',
-  'Océane': '🫧'
+  'Océane': '🫧',
+  'Laurie': '🐿️'
 };
 const MONTHS = ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre'];
 const MSHORT = ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Jun', 'Jul', 'Aoû', 'Sep', 'Oct', 'Nov', 'Déc'];

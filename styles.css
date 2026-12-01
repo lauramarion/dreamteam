@@ -27,6 +27,7 @@
   --reader-clemence: #d97f00;  /* sunflower yellow */
   --reader-romane: #a3449c;    /* plum, distinct from Zoé's blue-violet */
   --reader-oceane: #4b5563;    /* dark grey */
+  --reader-laurie: #c5500f;    /* burnt orange, redder than Clémence's amber */
 
   /* Surfaces */
   --bg: #f4f6fb;
@@ -101,6 +102,7 @@ html[data-theme="dark"] {
   /* ── Reader accents: lighter variants so dark text on pills stays readable ── */
   --reader-romane: #c77dc0;
   --reader-oceane: #9ca3af;
+  --reader-laurie: #ea6a2a;
 
   /* ── Surfaces ── */
   --bg: #1c2035;
